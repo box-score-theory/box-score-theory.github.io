@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://box-score-theory.github.io/sitemap.xml

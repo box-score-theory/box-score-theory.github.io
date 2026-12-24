@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box Score Theory | Sports Data for the People Who Play</title>
+  <meta name="description" content="The numbers behind sports, explained for the people who play. Honest golf benchmarks, ratings analysis, and coverage across NFL, NBA, soccer, and golf.">
+  <link rel="canonical" href="https://box-score-theory.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Box Score Theory">
+  <meta property="og:title" content="Box Score Theory | Sports Data for the People Who Play">
+  <meta property="og:description" content="The numbers behind sports, explained for the people who play. Featured stories on Jaxon Smith-Njigba, Luka Doncic, Tottenham Hotspur, Tiger Woods, and Sam Darnold.">
+  <meta property="og:url" content="https://box-score-theory.github.io/">
+  <meta property="og:image" content="https://box-score-theory.github.io/images/jsn-seahawks-2026.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Box Score Theory | Sports Data for the People Who Play">
+  <meta name="twitter:description" content="The numbers behind sports, explained for the people who play.">
+  <meta name="twitter:image" content="https://box-score-theory.github.io/images/jsn-seahawks-2026.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23b84300'/%3E%3Crect x='7' y='17' width='4.5' height='8' rx='1' fill='%23fff'/%3E%3Crect x='13.75' y='9' width='4.5' height='16' rx='1' fill='%23fff'/%3E%3Crect x='20.5' y='13' width='4.5' height='12' rx='1' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Box Score Theory home">
+        <span class="brand-dot" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+            <rect x="2" y="8" width="2.8" height="6" rx="0.4" fill="#FFFFFF"/>
+            <rect x="6.6" y="3" width="2.8" height="11" rx="0.4" fill="#FFFFFF"/>
+            <rect x="11.2" y="5.5" width="2.8" height="8.5" rx="0.4" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">Box Score Theory</span>
+      </a>
+      <div class="nav-scroll-wrap">
+        <nav aria-label="Primary navigation" class="main-nav">
+          <a class="nav-link active" data-nav="all" href="index.html">Home</a>
+          <a class="nav-link" data-nav="golf" href="index.html?section=golf">Golf</a>
+          <a class="nav-link" data-nav="nfl" href="index.html?section=nfl">NFL</a>
+          <a class="nav-link" data-nav="soccer" href="index.html?section=soccer">Soccer</a>
+          <a class="nav-link" data-nav="nba" href="index.html?section=nba">NBA</a>
+          <a class="nav-link" data-nav="tools" href="index.html?section=tools">Tools</a>
+          <a class="nav-link" data-nav="about" href="about.html">About</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="index-bar-wrap" aria-label="Box Score Index">
+    <div class="container">
+      <div class="index-bar">
+        <span class="index-bar-label">Index &rsaquo;</span>
+        <a class="index-chip" href="articles/jsn-mvp-2026.html"><span class="index-chip-code">JSN</span><span class="index-chip-val">1,613 YDS &middot; 15 TD</span></a>
+        <a class="index-chip" href="articles/luka-doncic-scoring-usage.html"><span class="index-chip-code">LUKA</span><span class="index-chip-val">21.1 PPG J &middot; 36.0</span></a>
+        <a class="index-chip" href="articles/tottenham-de-zerbi-man-utd.html"><span class="index-chip-code">SPURS</span><span class="index-chip-val">17 GA &middot; 16 GP</span></a>
+        <a class="index-chip" href="articles/tiger-woods-hero-world-challenge.html"><span class="index-chip-code">TIGER</span><span class="index-chip-val">+60% TV &middot; GC</span></a>
+        <a class="index-chip" href="articles/sam-darnold-streaky-season.html"><span class="index-chip-code">DARNOLD</span><span class="index-chip-val">B+ &middot; 121.3 RTG</span></a>
+      </div>
+    </div>
+  </div>
+
+<main class="container">
+<div class="edition-strip">
+<h1 class="page-h1">The numbers behind sports, explained for the people who play.</h1>
+<div class="edition-stamp"><strong>VOL. 01</strong> · DEC 24, 2026 · 5 STORIES · 1 TOOL</div>
+</div>
+<div aria-live="polite" class="filter-status view-hidden" id="filter-status" role="status"></div>
+<section aria-label="Lead feature" class="front-lead" data-category="nfl" id="sec-hero">
+<a class="lead-split-card" href="articles/jsn-mvp-2026.html">
+<div class="lead-split-photo">
+<img alt="Seattle Seahawks wide receiver Jaxon Smith-Njigba (#11) battling defenders in Week 3 vs. Washington Commanders, Sept 27, 2026" loading="eager" src="images/jsn-seahawks-2026.jpg"/>
+</div>
+<div class="lead-split-body">
+<div>
+<div class="pill-row">
+<span class="pill pill-accent">NFL Lead</span>
+<span class="pill pill-stat">1,613 YDS · 15 TD</span>
+</div>
+<h2 class="lead-split-title">Is JSN the MVP?</h2>
+<p class="lead-split-deck">100 catches, 1,613 yards, and 15 TDs in 14 games while the usual MVP quarterbacks stumble or get hurt. The case for Jaxon Smith-Njigba over Brock Purdy.</p>
+</div>
+<div class="lead-stat-grid">
+<div class="lead-stat-cell">
+<div class="lead-stat-val">1,613</div>
+<div class="lead-stat-lbl">Rec Yards</div>
+</div>
+<div class="lead-stat-cell">
+<div class="lead-stat-val">15</div>
+<div class="lead-stat-lbl">Rec TD</div>
+</div>
+<div class="lead-stat-cell">
+<div class="lead-stat-val">3%</div>
+<div class="lead-stat-lbl">Kalshi MVP</div>
+</div>
+</div>
+<div class="lead-split-meta">
+<span>By Ben Ringsmuth · Dec 24, 2026</span>
+<span class="cta">Read story ›</span>
+</div>
+</div>
+</a>
+<div class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._Seattle_Seahawks_(55685987256).jpg" rel="noopener noreferrer" target="_blank">All-Pro Reels</a> (Sept 27, 2026) via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></div>
+</section>
+<section aria-label="Published stories" class="section-block" id="sec-stories">
+<div class="section-header">
+<h2 class="section-heading">Published Stories</h2>
+<span class="section-sub">4 features + JSN lead above · All metrics verified Dec 2026</span>
+</div>
+<div class="stories-grid" id="stories-grid">
+<article class="story-card" data-category="nba">
+<a aria-label="Read Luka Doncic Lakers story" class="story-card-thumb pos-center" href="articles/luka-doncic-scoring-usage.html">
+<img alt="Crypto.com Arena interior during a Los Angeles Lakers game, Nov 29, 2024" loading="eager" src="images/luka-crypto-arena-2024.jpg"/>
+</a>
+<div class="story-card-body">
+<div class="story-card-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg" rel="noopener noreferrer" target="_blank">Troutfarm27</a> (Nov 29, 2024) via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></div>
+<div class="story-card-tags">
+<span class="pill pill-accent">NBA</span>
+<span class="pill pill-dark">21.1 PPG Jumpers</span>
+</div>
+<h3 class="story-card-title"><a href="articles/luka-doncic-scoring-usage.html">Luka Is Breaking the High-Usage Curse. Wembanyama Might Still Win MVP.</a></h3>
+<p class="story-card-deck">40.6% usage, ~61.1% true shooting, and a 23-6 Lakers roster built to cover his weaknesses. Why the two-way gap still tilts toward San Antonio right now.</p>
+<div class="card-boxscore">
+<div class="card-bs-cell">
+<div class="card-bs-val">36.0</div>
+<div class="card-bs-lbl">PPG</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">40.6%*</div>
+<div class="card-bs-lbl">USG%</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">~61.1%</div>
+<div class="card-bs-lbl">TS%</div>
+</div>
+</div>
+</div>
+<div class="story-card-foot">
+<span>Dec 24, 2026</span>
+<a class="story-card-cta" href="articles/luka-doncic-scoring-usage.html">Read story ›</a>
+</div>
+</article>
+<article class="story-card" data-category="soccer">
+<a aria-label="Read Tottenham Hotspur De Zerbi story" class="story-card-thumb pos-center" href="articles/tottenham-de-zerbi-man-utd.html">
+<img alt="Tottenham Hotspur Stadium rising above North London rooftops, March 2019" loading="eager" src="images/tottenham-hotspur-stadium-2019.jpg"/>
+</a>
+<div class="story-card-body">
+<div class="story-card-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_new_stadium_2019.jpg" rel="noopener noreferrer" target="_blank">Acabashi</a> (Mar 17, 2019) via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></div>
+<div class="story-card-tags">
+<span class="pill pill-accent">Soccer</span>
+<span class="pill pill-dark">1.06 GA / Match</span>
+</div>
+<h3 class="story-card-title"><a href="articles/tottenham-de-zerbi-man-utd.html">Two Years Near the Drop, Now 12th: Is De Zerbi Fixing Spurs?</a></h3>
+<p class="story-card-deck">After back-to-back 17th-place finishes, Tottenham cut goals allowed under Roberto De Zerbi. The problem is 17 goals scored through 16 matches.</p>
+<div class="card-boxscore">
+<div class="card-bs-cell">
+<div class="card-bs-val">12th</div>
+<div class="card-bs-lbl">PL Table</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">17 / 17</div>
+<div class="card-bs-lbl">GF / GA</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">1.06</div>
+<div class="card-bs-lbl">GA / Match</div>
+</div>
+</div>
+</div>
+<div class="story-card-foot">
+<span>Dec 24, 2026</span>
+<a class="story-card-cta" href="articles/tottenham-de-zerbi-man-utd.html">Read story ›</a>
+</div>
+</article>
+<article class="story-card" data-category="golf">
+<a aria-label="Read Tiger Woods TV ratings story" class="story-card-thumb pos-tiger" href="articles/tiger-woods-hero-world-challenge.html">
+<img alt="Tiger Woods walking on the course at the 2018 Quicken Loans National" loading="eager" src="images/tiger-woods-2018.jpg"/>
+</a>
+<div class="story-card-body">
+<div class="story-card-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tiger_Woods_2018.jpg" rel="noopener noreferrer" target="_blank">Keith Allison</a> (2018 Quicken Loans National) via Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener noreferrer" target="_blank">CC BY-SA 2.0</a></div>
+<div class="story-card-tags">
+<span class="pill pill-accent">Golf</span>
+<span class="pill pill-dark">+60% YoY Golf Ch.</span>
+</div>
+<h3 class="story-card-title"><a href="articles/tiger-woods-hero-world-challenge.html">Tiger Woods: Smaller Field, Bigger TV Numbers</a></h3>
+<p class="story-card-deck">Scottie Scheffler is putting up peak-Tiger Strokes Gained numbers. So why did a last-place Tiger still lift Golf Channel by 60% YoY and NBC weekend by 14% YoY?</p>
+<div class="card-boxscore">
+<div class="card-bs-cell">
+<div class="card-bs-val">+60%</div>
+<div class="card-bs-lbl">Golf Ch. YoY</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">+14%</div>
+<div class="card-bs-lbl">NBC Wknd</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">20</div>
+<div class="card-bs-lbl">Hero Field</div>
+</div>
+</div>
+</div>
+<div class="story-card-foot">
+<span>Dec 2026</span>
+<a class="story-card-cta" href="articles/tiger-woods-hero-world-challenge.html">Read story ›</a>
+</div>
+</article>
+<article class="story-card" data-category="nfl">
+<a aria-label="Read Sam Darnold Seahawks story" class="story-card-thumb pos-darnold" href="articles/sam-darnold-streaky-season.html">
+<img alt="Seattle Seahawks quarterback Sam Darnold at the Super Bowl LX victory parade, Feb 11, 2026" loading="eager" src="images/sam-darnold-parade-2026.jpg"/>
+</a>
+<div class="story-card-body">
+<div class="story-card-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Seattle_Seahawks_Super_Bowl_LX_parade_-_16_(Sam_Darnold).jpg" rel="noopener noreferrer" target="_blank">SounderBruce</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></div>
+<div class="story-card-tags">
+<span class="pill pill-accent">NFL</span>
+<span class="pill pill-dark">B+ Grade</span>
+</div>
+<h3 class="story-card-title"><a href="articles/sam-darnold-streaky-season.html">Before the Rams Game: Grading Sam Darnold's Streaky Season</a></h3>
+<p class="story-card-deck">102.4, 158.3, and 121.3 passer ratings with zero turnovers over his last three games. The honest B+ case entering Week 16.</p>
+<div class="card-boxscore">
+<div class="card-bs-cell">
+<div class="card-bs-val">B+</div>
+<div class="card-bs-lbl">Grade</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">121.3</div>
+<div class="card-bs-lbl">Last Game RTG</div>
+</div>
+<div class="card-bs-cell">
+<div class="card-bs-val">9-5</div>
+<div class="card-bs-lbl">SEA Record</div>
+</div>
+</div>
+</div>
+<div class="story-card-foot">
+<span>Dec 2026</span>
+<a class="story-card-cta" href="articles/sam-darnold-streaky-season.html">Read story ›</a>
+</div>
+</article>
+</div>
+</section>
+<section aria-label="Upcoming sports calendar" class="section-block" id="sec-slate">
+<div class="slate-band">
+<div class="slate-band-head">
+<div class="slate-band-title">Upcoming on the calendar</div>
+<span class="section-sub">Key dates to track</span>
+</div>
+<div class="slate-band-grid">
+<div class="slate-pill-item"><b>Dec 25, 2026</b>Rams at Seahawks (NFL Week 16)</div>
+<div class="slate-pill-item"><b>Dec 25, 2026</b>76ers at Lakers (NBA Christmas)</div>
+<div class="slate-pill-item"><b>Dec 26, 2026</b>Bournemouth at Spurs (PL)</div>
+<div class="slate-pill-item"><b>Jan 21 to 24, 2027</b>The American Express (PGA)</div>
+<div class="slate-pill-item"><b>Apr 8 to 11, 2027</b>The Masters at Augusta</div>
+</div>
+</div>
+</section>
+<section class="section-block" data-category="tools" id="sec-tools">
+<div class="section-header">
+<h2 class="section-heading">Amateur Golf Benchmark Calculator</h2>
+<span class="section-sub">Grounded in published Shot Scope handicap averages</span>
+</div>
+<div class="tool-card">
+<p class="tool-desc">Enter your handicap index and typical 18-hole averages to see how your game stacks up against published <a href="https://shotscope.com/blog/practice-green/game-improvement/reduce-your-handicap-5hcp-averages/" rel="noopener noreferrer" target="_blank">Shot Scope</a> and <a href="https://www.datatee.golf/golf-stats/by-handicap/" rel="noopener noreferrer" target="_blank">Golf Monthly / Shot Scope (Feb 2025)</a> handicap benchmarks. Note: this tool benchmarks core counting stats only; it does not track directional misses, penalty strokes, or shot dispersion.</p>
+<div class="tool-controls">
+<label class="tool-label">Handicap index
+              <select class="tool-input" id="calc-hcp">
+<option value="0">Scratch (0)</option>
+<option selected="" value="5">5 handicap</option>
+<option value="10">10 handicap</option>
+<option value="15">15 handicap</option>
+<option value="20">20 handicap</option>
+<option value="25">25 handicap</option>
+</select>
+</label>
+<label class="tool-label">Your GIR per round (0 to 18)
+              <input class="tool-input" id="calc-gir" max="18" min="0" step="0.5" type="number" value="8"/>
+</label>
+<label class="tool-label">Your fairways hit (%)
+              <input class="tool-input" id="calc-fir" max="100" min="0" step="1" type="number" value="50"/>
+</label>
+<label class="tool-label">Your putts per round
+              <input class="tool-input" id="calc-putts" max="50" min="18" step="0.5" type="number" value="31"/>
+</label>
+</div>
+<div aria-live="polite" class="tool-results" id="calc-results"></div>
+<div class="tool-takeaway" id="calc-takeaway"></div>
+<p class="tool-footnote">Source reconciliation (Dec 2026): Shot Scope's 5-handicap Law of Averages post reports 41% GIR (7.4/round), 51% fairways hit, and 47% up-and-down; Golf Monthly's February 2025 Shot Scope table reports 30.3 putts/round for a 5-handicap. Shot-tracker samples skew toward avid golfers who track rounds digitally.</p>
+</div>
+</section>
+<section class="section-block" id="sec-pillars">
+<div class="section-header">
+<h2 class="section-heading">What Box Score Theory Covers</h2>
+<span class="section-sub">Two clear lanes</span>
+</div>
+<div class="pillars-grid">
+<div class="pillar-card">
+<div class="pillar-kicker">Pillar 1</div>
+<h3 class="pillar-title">Sports Analysis</h3>
+<p class="pillar-copy">Readable, source-linked pieces on TV ratings, player variance, and league trends across golf, football, soccer, and basketball, written with straightforward comparisons instead of dense dashboards.</p>
+</div>
+<div class="pillar-card">
+<div class="pillar-kicker">Pillar 2</div>
+<h3 class="pillar-title">Everyday Athlete Tools</h3>
+<p class="pillar-copy">Lightweight calculators grounded in published amateur data so weekend golfers and rec-league players can benchmark against peers rather than tour-pro averages.</p>
+</div>
+</div>
+</section>
+<section class="section-block">
+<div class="updates-strip">
+<div>
+<h2>Newsletter launching soon</h2>
+<p>Bookmark this page for new stories and golf benchmark updates while we pick our newsletter home.</p>
+</div>
+<span class="updates-badge">No signups collected yet</span>
+</div>
+</section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-wordmark">Box Score Theory</span>
+        <span class="footer-sep">&middot;</span>
+        <a href="https://box-score-theory.github.io/">box-score-theory.github.io</a>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="editorial-standards.html">Editorial Standards</a>
+        <a href="corrections.html">Corrections</a>
+        <a href="https://github.com/box-score-theory/box-score-theory.github.io" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>
