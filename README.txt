@@ -1,9 +1,9 @@
-BOX SCORE THEORY - MULTI-PAGE STATIC SITE PACKAGE (v2, Burnt Orange Edition)
+BOX SCORE THEORY - MULTI-PAGE STATIC SITE PACKAGE (v3, 10-Color Editorial Themes)
 =============================================================================
 
 How to deploy to GitHub Pages (box-score-theory.github.io):
 
-1. Unzip box-score-theory-site-v2.zip on your computer.
+1. Unzip box-score-theory-site-v3.zip on your computer.
 2. Open your box-score-theory.github.io repository on GitHub (or your local clone).
 3. Replace the old root index.html with the new index.html from this folder.
 4. Upload all remaining files and folders into the ROOT of the repository, keeping
@@ -41,3 +41,22 @@ What's in this build:
 - robots.txt and sitemap.xml ready for search engines.
 - Amateur Golf Benchmark Calculator logic preserved unchanged on index.html.
 - No newsletter signup form and no Substack integration yet.
+
+10-Color Editorial Article Theme Rotation (assets/styles.css):
+- Apply one theme class on the <body> tag of each /articles/*.html page.
+- Classic burnt orange (.theme-orange, #B84300) is ALWAYS reserved for the
+  homepage, trust pages, and the current main lead header article.
+
+Current Assignments (Dec 24, 2026):
+  1. .theme-orange   (#B84300) -> articles/jsn-mvp-2026.html (lead hero)
+  2. .theme-forest   (#1E5238) -> articles/tiger-woods-hero-world-challenge.html
+  3. .theme-plum     (#5B2C6F) -> articles/luka-doncic-scoring-usage.html
+  4. .theme-maroon   (#7A1F2B) -> articles/tottenham-de-zerbi-man-utd.html
+  5. .theme-cobalt   (#1E4B7A) -> articles/sam-darnold-streaky-season.html
+
+Upcoming Rotation Slots (Slots 6-10 for future articles):
+  6. .theme-teal     (#145B5E)
+  7. .theme-ochre    (#825107)
+  8. .theme-slate    (#3C4B54)
+  9. .theme-burgundy (#6E2440)
+ 10. .theme-sage     (#3B5E3F)

@@ -24,6 +24,102 @@
   --read-w: 740px;
 }
 
+/* ================= 10-COLOR EDITORIAL ARTICLE THEME ROTATION =================
+ * Rotation order (apply class to <body> on each /articles/*.html page):
+ *   1. .theme-orange   - RESERVED for the current main lead header article
+ *   2. .theme-forest   - Deep forest green
+ *   3. .theme-plum     - Rich plum / purple
+ *   4. .theme-maroon   - Deep maroon / oxblood
+ *   5. .theme-cobalt   - Steel cobalt blue
+ *   6. .theme-teal     - Deep coastal teal
+ *   7. .theme-ochre    - Warm golden ochre
+ *   8. .theme-slate    - Editorial slate blue-grey
+ *   9. .theme-burgundy - Deep wine burgundy
+ *  10. .theme-sage     - Deep botanical sage
+ * Homepage, trust pages, and the lead hero ALWAYS stay on .theme-orange (#B84300).
+ * =========================================================================== */
+.theme-orange {
+  --accent: #B84300;
+  --accent-deep: #913500;
+  --accent-darker: #742A00;
+  --accent-hover: #963600;
+  --accent-tint: #FBF1EB;
+  --on-orange-muted: #FCE5D6;
+}
+.theme-forest {
+  --accent: #1E5238;
+  --accent-deep: #153D29;
+  --accent-darker: #0E2B1C;
+  --accent-hover: #163F2B;
+  --accent-tint: #EEF5F1;
+  --on-orange-muted: #D8EBE0;
+}
+.theme-plum {
+  --accent: #5B2C6F;
+  --accent-deep: #442054;
+  --accent-darker: #31163D;
+  --accent-hover: #472257;
+  --accent-tint: #F5EFF7;
+  --on-orange-muted: #EBDEF0;
+}
+.theme-maroon {
+  --accent: #7A1F2B;
+  --accent-deep: #5D1720;
+  --accent-darker: #451017;
+  --accent-hover: #611822;
+  --accent-tint: #F8EFF0;
+  --on-orange-muted: #F3DCDF;
+}
+.theme-cobalt {
+  --accent: #1E4B7A;
+  --accent-deep: #16385C;
+  --accent-darker: #0F2842;
+  --accent-hover: #173B61;
+  --accent-tint: #EEF4FA;
+  --on-orange-muted: #D8E7F5;
+}
+.theme-teal {
+  --accent: #145B5E;
+  --accent-deep: #0E4447;
+  --accent-darker: #0A3133;
+  --accent-hover: #0F474A;
+  --accent-tint: #EDF6F6;
+  --on-orange-muted: #D5EDED;
+}
+.theme-ochre {
+  --accent: #825107;
+  --accent-deep: #633D05;
+  --accent-darker: #4A2D03;
+  --accent-hover: #663F05;
+  --accent-tint: #FBF5EB;
+  --on-orange-muted: #F7E8D0;
+}
+.theme-slate {
+  --accent: #3C4B54;
+  --accent-deep: #2C383F;
+  --accent-darker: #1F282E;
+  --accent-hover: #2F3B42;
+  --accent-tint: #F0F3F5;
+  --on-orange-muted: #DFE6EA;
+}
+.theme-burgundy {
+  --accent: #6E2440;
+  --accent-deep: #521A30;
+  --accent-darker: #3B1222;
+  --accent-hover: #571C32;
+  --accent-tint: #F7EFF2;
+  --on-orange-muted: #F0DCE4;
+}
+.theme-sage {
+  --accent: #3B5E3F;
+  --accent-deep: #2B462E;
+  --accent-darker: #1E3220;
+  --accent-hover: #2E4A31;
+  --accent-tint: #F0F5F0;
+  --on-orange-muted: #DFECE0;
+}
+
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
